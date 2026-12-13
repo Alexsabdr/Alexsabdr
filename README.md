@@ -1,12 +1,12 @@
 # Hi, I'm Aleksandr 👋
-
+ 
 **Java Backend Developer** · Software Engineering student at KFU · Mathematics & AI
-
+ 
 I build backend systems with Java and Spring Boot and focus on clean architecture and solving real engineering problems.  
 I've worked as a team lead on a Python project and I also teach math.
-
+ 
 ## 🛠 Tech Stack
-
+ 
 **Backend**
 <p align="left">
 <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40" /></a>
@@ -16,10 +16,45 @@ I've worked as a team lead on a Python project and I also teach math.
 <a href="https://kafka.apache.org" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=kafka" alt="Kafka" title="Kafka" width="40" height="40" /></a>
 <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ" title="RabbitMQ" width="40" height="40" /></a>
 </p>
-
+ 
 Spring Data JPA · JDBC · REST API · WebSocket
-
+ 
 **Frontend**
 <p align="left">
 <a href="https://www.typescriptlang.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="40" height="40" /></a>
-<a href="https://developer.mozilla.org
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40" /></a>
+<a href="https://react.dev" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="40" height="40" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40" /></a>
+</p>
+ 
+**Databases**
+<p align="left">
+<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40" /></a>
+<a href="https://www.mongodb.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="40" height="40" /></a>
+</p>
+ 
+**Tools & DevOps**
+<p align="left">
+<a href="https://git-scm.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40" /></a>
+<a href="https://www.docker.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40" /></a>
+<a href="https://maven.apache.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg" alt="Maven" title="Maven" width="40" height="40" /></a>
+<a href="https://gradle.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gradle/gradle-original.svg" alt="Gradle" title="Gradle" width="40" height="40" /></a>
+<a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="40" height="40" /></a>
+</p>
+ 
+## 🎮 Currently Working On
+ 
+Developing my own online game: designing the backend, game logic and real-time interaction between players.
+ 
+## 🎯 Engineering Interests
+ 
+Backend architecture & system design · Database optimization & transactions · Multithreading & concurrency · Distributed systems · Algorithms & math · AI
+ 
+## 📫 Contact
+ 
+[![Telegram](https://img.shields.io/badge/%40omrsddl-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/omrsddl)
+[![Gmail](https://img.shields.io/badge/shurik1501%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shurik1501@gmail.com)
+ 
+*Always learning. Always building.*
+ 
