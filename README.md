@@ -1,10 +1,21 @@
 # Hi, I'm Aleksandr 👋
  
-**Java Backend Developer** · Software Engineering student at KFU · Mathematics & AI
+**Java Backend Developer** who also builds serious frontends · Software Engineering student at KFU · Mathematics & AI
  
 I build backend systems with Java and Spring Boot and focus on clean architecture and solving real engineering problems.  
 I've worked as a team lead on a Python project and I also teach math.
  
+## 📂 Projects
+
+| Project | What it is | Stack | Demo |
+|---|---|---|---|
+| [linewatch](https://github.com/Alexsabdr/linewatch) | Control room for a production line: live telemetry, thresholds and incidents, anomaly detection | Java 21, Spring Boot, WebSocket, PostgreSQL, Python/FastAPI, React | [open](https://alexsabdr.github.io/linewatch/) |
+| [pay-core](https://github.com/Alexsabdr/pay-core) | Payment core of a small bank: accounts, transfers, double-entry ledger, fraud checks | Java, Spring Boot, Spring Security, PostgreSQL, Python/FastAPI, React | [open](https://alexsabdr.github.io/pay-core/) |
+| [docflow](https://github.com/Alexsabdr/docflow) | Document approval: routes, sign-offs, registration, personal data redaction in text and PDFs | Java, Spring Boot, RabbitMQ, PostgreSQL, Python/FastAPI, React | [open](https://alexsabdr.github.io/docflow/) |
+| [gambit](https://github.com/Alexsabdr/gambit) | Chess in the browser: play the engine or a friend, clocks, game analysis, archive | TypeScript, React | [open](https://alexsabdr.github.io/gambit/) |
+| [flowboard](https://github.com/Alexsabdr/flowboard) | Diagram board with live co-editing between tabs: CRDT, shared undo, cursors | TypeScript, React, IndexedDB | [open](https://alexsabdr.github.io/flowboard/) |
+| [beatgrid](https://github.com/Alexsabdr/beatgrid) | Drum machine on Web Audio: synthesized voices, patterns and song, WAV export | TypeScript, React, Web Audio | [open](https://alexsabdr.github.io/beatgrid/) |
+
 ## 🛠 Tech Stack
  
 **Backend**
